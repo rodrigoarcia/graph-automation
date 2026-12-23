@@ -1,0 +1,20 @@
+# Secrets and local config - never commit these
+.env
+*.env
+secrets*.json
+appsettings.local.json
+*.pfx
+*.p12
+*.pem
+*.key
+
+# Exports and logs that may contain tenant data
+*.csv
+*.log
+exports/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
